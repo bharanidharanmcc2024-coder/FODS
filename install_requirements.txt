@@ -1,0 +1,8 @@
+transformers
+torch
+sentence-transformers
+faiss-cpu
+pymupdf
+pytesseract
+pillow
+numpy
